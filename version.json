@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "3.22.1",
-  "notes": "左上角图例可点按展开/收起，默认收起不遮K线；图表绘图区拉满，价格轴收紧。",
+  "versionCode": 43,
+  "versionName": "3.22.2",
+  "notes": "修复更新弹窗不出现：切回软件也会检查更新，设置「关于」新增「检查更新」按钮。",
   "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
-  "md5": "7f9130033653453513d9a49ee295c788"
+  "md5": "b2bfcca6d3217d5f978ff14186d442f8"
 }
