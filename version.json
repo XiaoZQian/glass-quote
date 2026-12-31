@@ -1,0 +1,7 @@
+{
+  "versionCode": 41,
+  "versionName": "3.22",
+  "notes": "新增软件内强制更新：打开 App 自动检查，有新版弹窗下载安装。",
+  "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
+  "md5": "da02170516171edc3cf3367adc1a082a"
+}
