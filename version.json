@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "3.22.2",
-  "notes": "修复更新弹窗不出现：切回软件也会检查更新，设置「关于」新增「检查更新」按钮。",
+  "versionCode": 44,
+  "versionName": "3.22.3",
+  "notes": "取数失败如实提示并保留旧图，不再只剩一根K线；K线与热力图流畅度优化。",
   "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
-  "md5": "b2bfcca6d3217d5f978ff14186d442f8"
+  "md5": "f6e9b6f7808256aa256950563af27cd3"
 }
