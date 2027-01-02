@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "3.24.1",
-  "notes": "底部 Dock 液态玻璃透镜升级：按住滑动时透镜跟随手指，滑到的图标和文字会亮起蓝色，透镜边缘有高光效果，滑过每个图标有震动反馈，松手落到最近的页面。含此前全部内容。",
+  "versionCode": 51,
+  "versionName": "3.24.2",
+  "notes": "Dock 透镜重做：按住滑动时透镜变大、上下超出 Dock，近透明透出下层，边缘细柔高光，镜下图标放大变蓝，跨格震动。暗色模式去灰底：纯黑背景、近黑半透明玻璃、镜面边缘。含此前全部内容。",
   "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
-  "md5": "93dcbaeb374afff6c34f757e419aecb3"
+  "md5": "4e6e12f039da20decaf867fca42dd82d"
 }
