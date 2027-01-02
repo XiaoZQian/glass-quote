@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "3.24.10",
-  "notes": "Dock 透镜恢复强光炫观感，滑动闪烁修复。",
+  "versionCode": 60,
+  "versionName": "3.24.11",
+  "notes": "Dock 透镜横线修复。",
   "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
-  "md5": "ce67d8284c177b2cd46de7a77567929e"
+  "md5": "b01e801c674ffca676ebf3521a292698"
 }

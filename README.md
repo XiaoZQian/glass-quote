@@ -5,5 +5,5 @@
 - version.json：最新版本清单
 - GlassQuote.apk.b64：安装包（base64 文本，App 下载后自动解码校验）
 
-当前版本：v3.24.10（versionCode 59，md5 ce67d8284c177b2cd46de7a77567929e）
-更新说明：Dock 透镜恢复强光炫观感，滑动闪烁修复。
+当前版本：v3.24.11（versionCode 60，md5 b01e801c674ffca676ebf3521a292698）
+更新说明：Dock 透镜横线修复。
