@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "3.24.4",
-  "notes": "Dock 透镜按两视频对比重做：宽胶囊透镜（高1.30倍/宽1.55格）、磨砂提亮内里、底板边框在透镜内弯折折射+侧缘色散、边缘图标拉伸、中心图标1.3倍变蓝、选中药丸蓝调、底板更实。含此前全部内容。",
+  "versionCode": 54,
+  "versionName": "3.24.5",
+  "notes": "Dock 透镜真折射：底板边框进透镜弯折成弧线移位（去掉两条直线彩线），滑动时高光闪现扫过透镜边缘、随速度强弱，静止消失，浅色更克制。含此前全部内容。",
   "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
-  "md5": "1642ffdea7205bf24513f8a2604c531c"
+  "md5": "3d3b78ba5e2599bcbe8a9dc34067f5ab"
 }
