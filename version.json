@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "3.24.3",
-  "notes": "Dock 透镜重做（上下超出 Dock、近透明、细柔边缘、图标放大变蓝、跨格震动）+ 暗色模式去灰底（纯黑背景、近黑半透明玻璃）+ 暗色 K线影线/边框随涨跌色清晰可见（亮色保持黑边）。含此前全部内容。",
+  "versionCode": 53,
+  "versionName": "3.24.4",
+  "notes": "Dock 透镜按两视频对比重做：宽胶囊透镜（高1.30倍/宽1.55格）、磨砂提亮内里、底板边框在透镜内弯折折射+侧缘色散、边缘图标拉伸、中心图标1.3倍变蓝、选中药丸蓝调、底板更实。含此前全部内容。",
   "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
-  "md5": "11738b39939478c4d51a1ae342a6f8f6"
+  "md5": "1642ffdea7205bf24513f8a2604c531c"
 }
