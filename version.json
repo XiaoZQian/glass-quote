@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "3.24.7",
-  "notes": "Dock 透镜模糊/光炫/透明度修复，滑动流畅度优化。",
+  "versionCode": 57,
+  "versionName": "3.24.8",
+  "notes": "Dock 透镜按参考视频重做，静置去淡蓝、滑动防闪烁、边缘细腻。",
   "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
-  "md5": "1b2df07aadeeca7a64424de745cff67e"
+  "md5": "1d749472ade254aa99dc09a8b7fa0e3a"
 }
