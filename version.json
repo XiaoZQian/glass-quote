@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "3.24",
-  "notes": "新增一键框架：画图工具里点框架，自动按15分钟/1小时/4小时/日线结构算出支撑、压力、强压力和翻转位置，画成带标签的色带在图上；色带可以点选锁定、删除，再点框架会更新位置（锁定的保留）。目前只支持币安标的。含此前全部内容。",
+  "versionCode": 50,
+  "versionName": "3.24.1",
+  "notes": "底部 Dock 液态玻璃透镜升级：按住滑动时透镜跟随手指，滑到的图标和文字会亮起蓝色，透镜边缘有高光效果，滑过每个图标有震动反馈，松手落到最近的页面。含此前全部内容。",
   "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
-  "md5": "dd63ac7fb266e87c31e8b0c68f926ef8"
+  "md5": "93dcbaeb374afff6c34f757e419aecb3"
 }
