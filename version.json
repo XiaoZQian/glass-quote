@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "3.24.8",
-  "notes": "Dock 透镜按参考视频重做，静置去淡蓝、滑动防闪烁、边缘细腻。",
+  "versionCode": 58,
+  "versionName": "3.24.9",
+  "notes": "Dock 静置药丸溢出修复，滑动闪烁优化。",
   "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
-  "md5": "1d749472ade254aa99dc09a8b7fa0e3a"
+  "md5": "ef43683d09985d1cea01f7b053aaa830"
 }
