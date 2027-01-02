@@ -1,7 +1,7 @@
 {
-  "versionCode": 55,
-  "versionName": "3.24.6",
-  "notes": "Dock 透镜光炫整圈覆盖、亮度调低；设置图标换齿轮；更新下载进度跟随真实进度平滑显示。",
+  "versionCode": 56,
+  "versionName": "3.24.7",
+  "notes": "Dock 透镜模糊/光炫/透明度修复，滑动流畅度优化。",
   "apkUrl": "https://raw.githubusercontent.com/XiaoZQian/glass-quote/main/GlassQuote.apk.b64",
-  "md5": "2c9744517c277f97c95b198bf36179bf"
+  "md5": "1b2df07aadeeca7a64424de745cff67e"
 }
